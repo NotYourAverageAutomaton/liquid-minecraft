@@ -1,0 +1,10 @@
+{"ev":"start","arm":"nav","seed":303,"course":"3","n_wp":8,"reach":1.2,"md5":{"rung3":"87f8490dabda53cb309ca8191013b636","cfc":"b9b16802d8e933dbfb52cc8af34803b7","adapter":"7a8435c7e4c60b2a550c2b8fcd11dc5e","weights":"e2df06ebc3ec101bffe4e54770648487"},"world_seed":"Seed: [-7408945943161341356]","start":[0.5,-60,0.5],"wps":[{"i":0,"x":-3.78,"z":0.43,"len":4.28,"turn":null},{"i":1,"x":-1.33,"z":9.59,"len":9.47,"turn":105.8},{"i":2,"x":-1.14,"z":20.52,"len":10.94,"turn":13.9},{"i":3,"x":-10.46,"z":14.62,"len":11.03,"turn":123.4},{"i":4,"x":-16.5,"z":16.11,"len":6.22,"turn":46.2},{"i":5,"x":-19.92,"z":12.92,"len":4.68,"turn":56.8},{"i":6,"x":-27.7,"z":16.17,"len":8.43,"turn":65.7},{"i":7,"x":-37.36,"z":10.87,"len":11.02,"turn":51.5}]}
+{"ev":"wp","arm":"nav","seed":303,"course":"3","i":0,"turn":null,"len":4.28,"reached":false,"ticks":60,"path":3,"stalls":0,"end":[-2.5,0.5]}
+{"ev":"wp","arm":"nav","seed":303,"course":"3","i":1,"turn":105.81969559192657,"len":9.47,"reached":false,"ticks":133,"path":8.32,"stalls":0,"end":[-1.5,8.33]}
+{"ev":"wp","arm":"nav","seed":303,"course":"3","i":2,"turn":13.908627033233643,"len":10.94,"reached":true,"ticks":53,"path":11.17,"stalls":0,"end":[-1.5,19.5]}
+{"ev":"wp","arm":"nav","seed":303,"course":"3","i":3,"turn":123.36101531982422,"len":11.03,"reached":true,"ticks":47,"path":9.87,"stalls":0,"end":[-9.5,14.5]}
+{"ev":"wp","arm":"nav","seed":303,"course":"3","i":4,"turn":46.182403564453125,"len":6.22,"reached":true,"ticks":32,"path":6.67,"stalls":0,"end":[-15.5,16.5]}
+{"ev":"wp","arm":"nav","seed":303,"course":"3","i":5,"turn":56.84418439865112,"len":4.68,"reached":true,"ticks":24,"path":4.71,"stalls":0,"end":[-18.83,13.17]}
+{"ev":"wp","arm":"nav","seed":303,"course":"3","i":6,"turn":65.69118797779083,"len":8.43,"reached":false,"ticks":118,"path":9.03,"stalls":0,"end":[-26.5,16.5]}
+{"ev":"wp","arm":"nav","seed":303,"course":"3","i":7,"turn":51.45929574966431,"len":11.02,"reached":true,"ticks":58,"path":11.89,"stalls":0,"end":[-36.54,11.49]}
+{"ev":"done"}

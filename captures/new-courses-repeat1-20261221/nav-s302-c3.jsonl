@@ -1,0 +1,10 @@
+{"ev":"start","arm":"nav","seed":302,"course":"3","n_wp":8,"reach":1.2,"md5":{"rung3":"87f8490dabda53cb309ca8191013b636","cfc":"b9b16802d8e933dbfb52cc8af34803b7","adapter":"7a8435c7e4c60b2a550c2b8fcd11dc5e","weights":"e2df06ebc3ec101bffe4e54770648487"},"world_seed":"Seed: [4541303283157828733]","start":[0.5,-60,0.5],"wps":[{"i":0,"x":-4.4,"z":-5.28,"len":7.58,"turn":null},{"i":1,"x":-12.75,"z":-4.52,"len":8.38,"turn":54.9},{"i":2,"x":-13.9,"z":-12.41,"len":7.98,"turn":86.9},{"i":3,"x":-17.27,"z":-22.51,"len":10.65,"turn":10.2},{"i":4,"x":-9.41,"z":-16.3,"len":10.02,"turn":146.8},{"i":5,"x":-14.47,"z":-22.53,"len":8.03,"turn":167.4},{"i":6,"x":-21.03,"z":-32.34,"len":11.8,"turn":5.3},{"i":7,"x":-23.94,"z":-26.79,"len":6.27,"turn":118.6}]}
+{"ev":"wp","arm":"nav","seed":302,"course":"3","i":0,"turn":null,"len":7.58,"reached":true,"ticks":33,"path":7.07,"stalls":0,"end":[-4.5,-4.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"3","i":1,"turn":54.94814157485962,"len":8.38,"reached":false,"ticks":117,"path":6.86,"stalls":0,"end":[-11.36,-4.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"3","i":2,"turn":86.9459080696106,"len":7.98,"reached":true,"ticks":37,"path":7.74,"stalls":0,"end":[-13.51,-11.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"3","i":3,"turn":10.172502994537354,"len":10.65,"reached":true,"ticks":55,"path":11.47,"stalls":0,"end":[-17.51,-21.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"3","i":4,"turn":146.8198299407959,"len":10.02,"reached":true,"ticks":44,"path":8.88,"stalls":0,"end":[-10.18,-17.2]}
+{"ev":"wp","arm":"nav","seed":302,"course":"3","i":5,"turn":167.43292808532715,"len":8.03,"reached":true,"ticks":31,"path":6.13,"stalls":0,"end":[-13.74,-21.74]}
+{"ev":"wp","arm":"nav","seed":302,"course":"3","i":6,"turn":5.308263301849365,"len":11.8,"reached":true,"ticks":60,"path":12.87,"stalls":0,"end":[-21.5,-31.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"3","i":7,"turn":118.59663963317871,"len":6.27,"reached":true,"ticks":23,"path":4.74,"stalls":0,"end":[-23.5,-27.5]}
+{"ev":"done"}

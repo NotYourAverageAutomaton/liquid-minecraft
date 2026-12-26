@@ -1,0 +1,10 @@
+{"ev":"start","arm":"nav","seed":303,"course":"0","n_wp":8,"reach":1.2,"md5":{"rung3":"87f8490dabda53cb309ca8191013b636","cfc":"b9b16802d8e933dbfb52cc8af34803b7","adapter":"7a8435c7e4c60b2a550c2b8fcd11dc5e","weights":"e2df06ebc3ec101bffe4e54770648487"},"world_seed":"Seed: [-3701273629750907966]","start":[0.5,-60,0.5],"wps":[{"i":0,"x":-4.75,"z":-4.92,"len":7.55,"turn":null},{"i":1,"x":-16.07,"z":-6.22,"len":11.39,"turn":39.4},{"i":2,"x":-11.2,"z":-2.71,"len":5.99,"turn":150.8},{"i":3,"x":-12.18,"z":-9.72,"len":7.07,"turn":133.7},{"i":4,"x":-10.2,"z":-0.89,"len":9.04,"turn":175.3},{"i":5,"x":-14.43,"z":4.11,"len":6.55,"turn":52.8},{"i":6,"x":-15.44,"z":-4,"len":8.17,"turn":132.8},{"i":7,"x":-10.45,"z":3.87,"len":9.32,"turn":154.7}]}
+{"ev":"wp","arm":"nav","seed":303,"course":"0","i":0,"turn":null,"len":7.55,"reached":true,"ticks":32,"path":6.43,"stalls":0,"end":[-4.05,-4.05]}
+{"ev":"wp","arm":"nav","seed":303,"course":"0","i":1,"turn":39.392359256744385,"len":11.39,"reached":true,"ticks":56,"path":11.78,"stalls":0,"end":[-15.03,-6.5]}
+{"ev":"wp","arm":"nav","seed":303,"course":"0","i":2,"turn":150.7901430130005,"len":5.99,"reached":true,"ticks":23,"path":4.55,"stalls":0,"end":[-12.23,-3.23]}
+{"ev":"wp","arm":"nav","seed":303,"course":"0","i":3,"turn":133.69170427322388,"len":7.07,"reached":false,"ticks":99,"path":5.35,"stalls":0,"end":[-12.5,-8.33]}
+{"ev":"wp","arm":"nav","seed":303,"course":"0","i":4,"turn":175.34130334854126,"len":9.04,"reached":true,"ticks":35,"path":6.96,"stalls":0,"end":[-10.91,-1.85]}
+{"ev":"wp","arm":"nav","seed":303,"course":"0","i":5,"turn":52.78733253479004,"len":6.55,"reached":true,"ticks":30,"path":6.12,"stalls":0,"end":[-14.07,3.07]}
+{"ev":"wp","arm":"nav","seed":303,"course":"0","i":6,"turn":132.7657413482666,"len":8.17,"reached":false,"ticks":115,"path":6.34,"stalls":0,"end":[-15.5,-2.3]}
+{"ev":"wp","arm":"nav","seed":303,"course":"0","i":7,"turn":154.7171115875244,"len":9.32,"reached":false,"ticks":131,"path":6.94,"stalls":0,"end":[-10.5,2.5]}
+{"ev":"done"}

@@ -2,7 +2,7 @@
 
 A small liquid (CfC / LTC-style) motor network that learns to walk and steer a Minecraft body with a local, three-factor, reward-modulated Hebbian rule: no backprop at run time. This repository holds the code and logs behind the claims on the NYAA Minecraft page.
 
-Status: code and simulation logs are public. The real-body run captures are **coming** (the capture host is offline); until they are here, the real-body claims below are marked "captures coming".
+Status: code, simulation logs and the real-body run captures are public. Recount every real-body claim with one command (Python 3, nothing to install): `python3 captures/check_claims.py`
 
 ## Claim -> evidence
 
@@ -12,8 +12,8 @@ Status: code and simulation logs are public. The real-body run captures are **co
 | Simulation cost per tick is small (the page says 110 us; this re-run measured 71 us) | same script and log |
 | A weak error signal made it worse (under-shoot drift) | `code/sim/lnn_budget_test.py`, `logs/sim/lnn_budget_test.stdout.txt` |
 | A smaller initial scale fixes the fragility: 8/8 learn, 6/8 re-adapt | `code/sim/lnn_rung1j_initstability.py`, `code/sim/lnn_rung1k_readapt_at_s01.py`, their logs |
-| Real body, new courses: 96% vs 100%, paths 1.66x, memory reset matched | `code/realbody/rung3.js`, `run_rung3.sh`, `score_rung3.py`, `cfc.js`, `adapter.js`, `walkcfc_weights.json`: **captures coming** |
-| Real body, 45-degree turns 4/4; 60-degree 8-21% | `code/realbody/rung2.js`, `score_rung2.py`: **captures coming** |
+| Real body, new courses: 96% vs 100%, paths 1.66x, memory reset matched | `code/realbody/rung3.js`, `run_rung3.sh`, `score_rung3.py`, `cfc.js`, `adapter.js`, `walkcfc_weights.json`; captures: `captures/new-courses-20261113`, run four more times in December: `captures/new-courses-repeat1..4-20261221` |
+| Real body, 45-degree turns 4/4; 60-degree 8-21% | `code/realbody/rung2.js`, `score_rung2.py`; captures: `captures/twist45-20261105`, `captures/twist60-60k-20261105`, and the four shorter runs that showed no recovery: `captures/twist60-20k-after-fix-NULL-20261105` |
 
 ## Files
 
@@ -22,6 +22,7 @@ Status: code and simulation logs are public. The real-body run captures are **co
 - `code/realbody/`: the controller port to a disposable Minecraft body (mineflayer), its runner and scorers, and the trained weights.
 
 To run the real-body scripts you need your own Minecraft server; they read the RCON password from the `RCON_PASSWORD` environment variable and stop if it is missing.
+- `captures/`: the real-body runs, one line per event, with a table from each claim to its folder and `check_claims.py`.
 
 ## Scrub
 

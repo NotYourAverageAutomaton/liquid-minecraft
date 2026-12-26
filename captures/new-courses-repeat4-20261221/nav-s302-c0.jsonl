@@ -1,0 +1,10 @@
+{"ev":"start","arm":"nav","seed":302,"course":"0","n_wp":8,"reach":1.2,"md5":{"rung3":"87f8490dabda53cb309ca8191013b636","cfc":"b9b16802d8e933dbfb52cc8af34803b7","adapter":"7a8435c7e4c60b2a550c2b8fcd11dc5e","weights":"e2df06ebc3ec101bffe4e54770648487"},"world_seed":"Seed: [2795034683001489510]","start":[0.5,-60,0.5],"wps":[{"i":0,"x":1.4,"z":-10.31,"len":10.85,"turn":null},{"i":1,"x":-4.74,"z":-13.19,"len":6.79,"turn":69.7},{"i":2,"x":-0.75,"z":-15.56,"len":4.65,"turn":124.3},{"i":3,"x":-5.49,"z":-21.18,"len":7.36,"turn":99.6},{"i":4,"x":-10.86,"z":-19.97,"len":5.49,"turn":62.4},{"i":5,"x":-16.85,"z":-28.87,"len":10.72,"turn":68.7},{"i":6,"x":-24.33,"z":-33.2,"len":8.64,"turn":26},{"i":7,"x":-17.62,"z":-26.68,"len":9.35,"turn":165.8}]}
+{"ev":"wp","arm":"nav","seed":302,"course":"0","i":0,"turn":null,"len":10.85,"reached":true,"ticks":49,"path":10.39,"stalls":0,"end":[1.5,-9.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"0","i":1,"turn":69.65250492095947,"len":6.79,"reached":false,"ticks":95,"path":6.54,"stalls":0,"end":[-3.5,-13.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"0","i":2,"turn":124.28311586380005,"len":4.65,"reached":true,"ticks":14,"path":2.5,"stalls":0,"end":[-1.4,-14.68]}
+{"ev":"wp","arm":"nav","seed":302,"course":"0","i":3,"turn":99.5938378572464,"len":7.36,"reached":true,"ticks":35,"path":7.51,"stalls":0,"end":[-5.49,-20.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"0","i":4,"turn":62.420196533203125,"len":5.49,"reached":false,"ticks":77,"path":4.36,"stalls":0,"end":[-9.5,-19.49]}
+{"ev":"wp","arm":"nav","seed":302,"course":"0","i":5,"turn":68.66764605045319,"len":10.72,"reached":false,"ticks":150,"path":10.81,"stalls":0,"end":[-16.5,-27.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"0","i":6,"turn":25.986506938934326,"len":8.64,"reached":true,"ticks":44,"path":9.37,"stalls":0,"end":[-23.5,-33.5]}
+{"ev":"wp","arm":"nav","seed":302,"course":"0","i":7,"turn":165.84887981414795,"len":9.35,"reached":true,"ticks":40,"path":8.09,"stalls":0,"end":[-18.4,-27.4]}
+{"ev":"done"}

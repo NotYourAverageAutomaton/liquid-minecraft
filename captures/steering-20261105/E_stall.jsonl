@@ -1,0 +1,2 @@
+{"ev":"start","mode":"E","arg":"stall","weights_seed":1,"init":0.1}
+{"ev":"ALERT","reason":"STALL","k":219,"planted":"stall"}
