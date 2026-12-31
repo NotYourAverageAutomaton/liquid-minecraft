@@ -2,6 +2,8 @@
 
 A small liquid (CfC / LTC-style) motor network that learns to walk and steer a Minecraft body with a local, three-factor, reward-modulated Hebbian rule: no backprop at run time. This repository holds the code and logs behind the claims on the NYAA Minecraft page.
 
+The page these claims come from, with the pictures: <https://nyaa.nizbot.com/minecraft.html>
+
 Status: code, simulation logs and the real-body run captures are public. Recount every real-body claim with one command (Python 3, nothing to install): `python3 captures/check_claims.py`
 
 ## Claim -> evidence
