@@ -10,8 +10,10 @@ It reads all 450 runs and counts ten of our numbers for December 28 again. If on
 
 ## What came out
 
-- **Our new rule: 90 runs, none found the way back.** Three networks, 30 runs each.
+- **Our new rule: 90 runs, none found the way back.** The liquid network, the same one with a small correction on top, and a plain network with a fixed memory, 30 runs each.
+- **Our new rule made a plain network without memory worse: 30 runs.** The twist hardly hurt it. Without learning it reached 24 targets in the last 50 seconds, with our rule 9.
 - **Our old, simple rule: 30 runs, all of them did.** We hadn't set a pass mark for it, so we report it as seen and not as a pass.
+- **The plain network without memory was faster all along:** 24 targets, twisted and without learning. Ours reached 18 after learning with the old rule, and 16 when nothing was twisted.
 - **By the marks written before: no useful advantage** for the liquid network over its two rivals. All three ended at exactly zero, so this test doesn't show which of them learns better.
 
 ## What's here

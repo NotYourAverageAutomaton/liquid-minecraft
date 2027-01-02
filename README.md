@@ -4,6 +4,8 @@ A small liquid (CfC / LTC-style) motor network that learns to walk and steer a M
 
 The page these claims come from, with the pictures: <https://nyaa.nizbot.com/minecraft.html>
 
+**New: [the December tests](december-tests/).** We bent the walker's steering by 60 degrees. The old simple rule found the way back in 30 of 30 runs, our new one in none of 90. All 450 runs are in there.
+
 Status: code, simulation logs and the real-body run captures are public. Recount every real-body claim with one command (Python 3, nothing to install): `python3 captures/check_claims.py`
 
 ## Claim -> evidence
@@ -30,6 +32,8 @@ To run the real-body scripts you need your own Minecraft server; they read the R
 
 `SCRUB.md` lists every file that differs from the lab original, with both md5s and what was replaced (local paths, internal ids). Numbers were not touched.
 
-## Licence
+## License
 
-GPL-3.0 (see `LICENSE`).
+Free under GPL-3.0: use it, change it, sell it, and if you pass it on, pass it on under the same license. Want to use it in something closed? Write to us: nizbotlab@gmail.com
+
+The full text is in `LICENSE`.

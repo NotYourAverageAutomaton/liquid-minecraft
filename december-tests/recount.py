@@ -10,7 +10,7 @@ def t(what, got, want):
     global bad; ok = got == want; bad += not ok; print("ok " if ok else "NO ", what, "|", got, "" if ok else f"| the page says {want}")
 if len(R) != 450: sys.exit(f"{len(R)} runs, 450 expected")
 t("runs", len(R), 450)
-t("improved rule, three networks: runs of 90 that reached anything in the last 1,000 ticks", sum(last(a, "learn", s) > 0 for a in ("A5", "A2on", "A3") for s in S), 0)
+t("improved rule, two networks, one of them also with a small correction on top: runs of 90 that reached anything in the last 1,000 ticks", sum(last(a, "learn", s) > 0 for a in ("A5", "A2on", "A3") for s in S), 0)
 rec = [(last("A4", "learn", s) - last("A4", "frozen", s)) / (last("A4", "clean", s) - last("A4", "frozen", s)) for s in S]
 t("older rule: runs of 30 that found the way back", sum(r > 0 for r in rec), 30)
 t("older rule: weakest run, percent of the old rate", round(100 * min(rec)), 72)
