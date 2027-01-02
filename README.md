@@ -4,6 +4,8 @@ A small liquid (CfC / LTC-style) motor network that learns to walk and steer a M
 
 The page these claims come from, with the pictures: <https://nyaa.nizbot.com/minecraft.html>
 
+**Looking for the model?** It has its own home: [NizBot Walker 512](https://github.com/NotYourAverageAutomaton/nizbot-walker-512). This repository is its proving ground: the experiments, all the runs, and the ideas that lost.
+
 **New: [the December tests](december-tests/).** We bent the walker's steering by 60 degrees. The old simple rule found the way back in 30 of 30 runs, our new one in none of 90. All 450 runs are in there.
 
 Status: code, simulation logs and the real-body run captures are public. Recount every real-body claim with one command (Python 3, nothing to install): `python3 captures/check_claims.py`
